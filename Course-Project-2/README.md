@@ -207,7 +207,7 @@ pip install pillow
 | 23B1289  | Jaswin Reddy Mandavyapuram |
 | 23B1236  | Kollapudi Jithin           |
 
-Guided by **Prof. Lakshmeesha Somappa**,
+Guided by **Prof. Laxmeesha Somappa**,
 Department of Electrical Engineering, IIT Bombay.
 
 ---
