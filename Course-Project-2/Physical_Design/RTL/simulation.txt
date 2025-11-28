@@ -1,0 +1,500 @@
+irun(64): 15.20-s021: (c) Copyright 1995-2017 Cadence Design Systems, Inc.
+irun: *N,CLEAN: Removing existing directory ./INCA_libs.
+file: conv5x5_netlist.v
+	module worklib.conv5x5:v
+		errors: 0, warnings: 0
+file: ../Verilog/conv5x5_TB.v
+	module worklib.conv5x5_TB:v
+		errors: 0, warnings: 0
+file: /vlsi/pdk/course_pdk_2025/tsmc_gp_65_stdio/tcbn65gplus_200a/TSMCHOME/digital/Front_End/verilog/tcbn65gplus_200a/tcbn65gplus.v
+	module tcbn65gplus.AN2D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AN2XD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AN3D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AN3XD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AO21D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AO21D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AO221D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AO221D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AO222D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AO22D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AO32D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AOI21D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AOI221D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AOI222D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AOI22D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.AOI32D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.BUFFD0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.BUFFD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.BUFFD2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.CKAN2D4:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.CKBD0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.CKBD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.CKBD16:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.CKND0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.CKND2D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.CKXOR2D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.CMPE42D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.DEL0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.DEL005:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.DEL01:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.DEL015:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.DEL1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.DFCND1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.DFCNQD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.DFND1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.DFND2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.DFQD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.EDFD2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.EDFQD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.FA1D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.HA1D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.IAO21D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.IINR4D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.IND2D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.IND2D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.IND3D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.INR2D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.INR2XD0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.INR2XD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.INR3D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.INVD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.INVD3:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.IOA21D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.IOA21D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.MAOI222D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.MAOI22D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.MOAI22D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.MUX2D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.MUX2ND0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.ND2D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.ND2D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.ND3D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.ND3D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.NR2D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.NR2D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.NR2XD0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.NR2XD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.NR3D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OA21D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OA222D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OA22D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OA31D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OAI211D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OAI21D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OAI221D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OAI222D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OAI22D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OAI32D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OR2D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OR2D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OR2XD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OR3D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OR3D2:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OR3XD1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.OR4D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.SDFND1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.SDFQND0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.XNR2D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.XNR4D0:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.XOR2D1:v
+		errors: 0, warnings: 0
+	module tcbn65gplus.XOR3D1:v
+		errors: 0, warnings: 0
+	primitive tcbn65gplus.tsmc_dff:v
+		errors: 0, warnings: 0
+	primitive tcbn65gplus.tsmc_mux:v
+		errors: 0, warnings: 0
+	primitive tcbn65gplus.tsmc_xbuf:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+		Caching library 'tcbn65gplus' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		conv5x5_TB
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		tcbn65gplus.AO21D1:v <0x4eb56d8e>
+			streams:   0, words:     0
+		tcbn65gplus.AO21D2:v <0x264d2a52>
+			streams:   0, words:     0
+		tcbn65gplus.AO21D2:v <0x64067878>
+			streams:   0, words:     0
+		tcbn65gplus.AO221D0:v <0x101c79c4>
+			streams:   0, words:     0
+		tcbn65gplus.AO221D0:v <0x564d7d83>
+			streams:   0, words:     0
+		tcbn65gplus.AO221D1:v <0x7910b177>
+			streams:   0, words:     0
+		tcbn65gplus.AO222D1:v <0x0133c76a>
+			streams:   0, words:     0
+		tcbn65gplus.AO222D1:v <0x4fbe53d2>
+			streams:   0, words:     0
+		tcbn65gplus.AO22D0:v <0x0b94ba1d>
+			streams:   0, words:     0
+		tcbn65gplus.AO22D0:v <0x36b44d57>
+			streams:   0, words:     0
+		tcbn65gplus.AO32D1:v <0x31917460>
+			streams:   0, words:     0
+		tcbn65gplus.AOI21D1:v <0x566eb3a8>
+			streams:   0, words:     0
+		tcbn65gplus.AOI221D0:v <0x21480d29>
+			streams:   0, words:     0
+		tcbn65gplus.AOI222D0:v <0x5e50ebee>
+			streams:   0, words:     0
+		tcbn65gplus.AOI22D1:v <0x7a72acec>
+			streams:   0, words:     0
+		tcbn65gplus.AOI32D1:v <0x5367c526>
+			streams:   0, words:     0
+		tcbn65gplus.CKXOR2D1:v <0x0732ffc4>
+			streams:   0, words:     0
+		tcbn65gplus.CKXOR2D1:v <0x1c628842>
+			streams:   0, words:     0
+		tcbn65gplus.CMPE42D1:v <0x263917d7>
+			streams:   0, words:     0
+		tcbn65gplus.CMPE42D1:v <0x3f7d7677>
+			streams:   0, words:     0
+		tcbn65gplus.DFCND1:v <0x202e198a>
+			streams:   0, words:     0
+		tcbn65gplus.DFCNQD1:v <0x48eeeabf>
+			streams:   0, words:     0
+		tcbn65gplus.DFND1:v <0x30d13a93>
+			streams:   0, words:     0
+		tcbn65gplus.DFND1:v <0x6104cf98>
+			streams:   0, words:     0
+		tcbn65gplus.DFND2:v <0x3ce98a5a>
+			streams:   0, words:     0
+		tcbn65gplus.DFQD1:v <0x2e17d654>
+			streams:   0, words:     0
+		tcbn65gplus.DFQD1:v <0x6e1c6975>
+			streams:   0, words:     0
+		tcbn65gplus.EDFD2:v <0x59818593>
+			streams:   0, words:     0
+		tcbn65gplus.EDFQD1:v <0x0f110731>
+			streams:   0, words:     0
+		tcbn65gplus.FA1D0:v <0x2ee825b4>
+			streams:   0, words:     0
+		tcbn65gplus.FA1D0:v <0x7dfcb134>
+			streams:   0, words:     0
+		tcbn65gplus.HA1D0:v <0x68a966f6>
+			streams:   0, words:     0
+		tcbn65gplus.IAO21D1:v <0x3e8f5db8>
+			streams:   0, words:     0
+		tcbn65gplus.IOA21D1:v <0x2279269d>
+			streams:   0, words:     0
+		tcbn65gplus.IOA21D1:v <0x603274b7>
+			streams:   0, words:     0
+		tcbn65gplus.IOA21D2:v <0x1832fa19>
+			streams:   0, words:     0
+		tcbn65gplus.MAOI222D1:v <0x3f8ae5a8>
+			streams:   0, words:     0
+		tcbn65gplus.MAOI22D1:v <0x0643e4e7>
+			streams:   0, words:     0
+		tcbn65gplus.MOAI22D1:v <0x2c8b8910>
+			streams:   0, words:     0
+		tcbn65gplus.MUX2D0:v <0x3d5c78e4>
+			streams:   0, words:     0
+		tcbn65gplus.MUX2ND0:v <0x28fd7f71>
+			streams:   0, words:     0
+		tcbn65gplus.OA21D1:v <0x1113d2ab>
+			streams:   0, words:     0
+		tcbn65gplus.OA222D1:v <0x61b647f3>
+			streams:   0, words:     0
+		tcbn65gplus.OA22D0:v <0x11f22eac>
+			streams:   0, words:     0
+		tcbn65gplus.OA31D1:v <0x587bbb9a>
+			streams:   0, words:     0
+		tcbn65gplus.OAI211D1:v <0x5eae6008>
+			streams:   0, words:     0
+		tcbn65gplus.OAI21D1:v <0x0305d588>
+			streams:   0, words:     0
+		tcbn65gplus.OAI21D1:v <0x414e87a2>
+			streams:   0, words:     0
+		tcbn65gplus.OAI221D0:v <0x1a265d38>
+			streams:   0, words:     0
+		tcbn65gplus.OAI221D0:v <0x5c77597f>
+			streams:   0, words:     0
+		tcbn65gplus.OAI222D0:v <0x29b60938>
+			streams:   0, words:     0
+		tcbn65gplus.OAI22D1:v <0x50bac11b>
+			streams:   0, words:     0
+		tcbn65gplus.OAI32D1:v <0x136d2134>
+			streams:   0, words:     0
+		tcbn65gplus.SDFND1:v <0x31fb5f1d>
+			streams:   0, words:     0
+		tcbn65gplus.SDFQND0:v <0x3361235a>
+			streams:   0, words:     0
+		tcbn65gplus.XNR2D1:v <0x2987a1bb>
+			streams:   0, words:     0
+		tcbn65gplus.XNR4D0:v <0x16c2c12c>
+			streams:   0, words:     0
+		tcbn65gplus.XOR2D1:v <0x36b1e305>
+			streams:   0, words:     0
+		tcbn65gplus.XOR3D1:v <0x3e0a9280>
+			streams:   0, words:     0
+		worklib.conv5x5_TB:v <0x4b310d0c>
+			streams:  13, words: 151750
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                   Instances  Unique
+		Modules:                3110      93
+		UDPs:                   1900       3
+		Primitives:            10778       9
+		Timing outputs:         3845      93
+		Registers:               562      28
+		Scalar wires:           5903       -
+		Expanded wires:           48       2
+		Always blocks:             1       1
+		Initial blocks:            3       3
+		Pseudo assignments:        8       8
+		Timing checks:          3508       -
+		Simulation timescale:    1ps
+	Writing initial simulation snapshot: worklib.conv5x5_TB:v
+Loading snapshot worklib.conv5x5_TB:v .................... Done
+ncsim> source /vlsi/cad/cadence/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> run
+----------------------------------------------------------------------------------------------------
+[50000] Uploading Kernel 1 : Mode - 0000 (signed)
+127, 127, 127, 127, 127
+127, 127, 127, 127, 127
+127, 127, 127, 127, 127
+127, 127, 127, 127, 127
+127, 127, 127, 127, 127
+----------------------------------------
+[130000] Kernel Loaded : Now uploading Image pixel All 255
+255, 255, 255, 255, 255
+255, 255, 255, 255, 255
+255, 255, 255, 255, 255
+255, 255, 255, 255, 255
+255, 255, 255, 255, 255
+[210000] -- Result generated, Calculation Pixel = 25*255*127 = 809625, Expected = 255, OUT PIXEL = 255
+[210000] Test Passed
+----------------------------------------------------------------------------------------------------
+[230000] Uploading Kernel 2 : Mode - 0000 (signed)
+-128, -128, -128, -128, -128
+-128, -128, -128, -128, -128
+-128, -128, -128, -128, -128
+-128, -128, -128, -128, -128
+-128, -128, -128, -128, -128
+----------------------------------------
+[310000] Kernel Loaded : Now uploading Image pixel All 255
+255, 255, 255, 255, 255
+255, 255, 255, 255, 255
+255, 255, 255, 255, 255
+255, 255, 255, 255, 255
+255, 255, 255, 255, 255
+[390000] -- Result generated, Calculation = -25*255*128 = -816000, Expected = 0, OUT PIXEL = 0
+[390000] Test Passed
+----------------------------------------------------------------------------------------------------
+[410000] Uploading Kernel 3 : Mode - 0001 Only Shift by 6
+60,   0, 60,   0, 60
+ 0, -64,  0, -64,  0
+ 0,   0, 64,   0,  0
+ 0, -64,  0, -64,  0
+60,   0, 60,   0, 60
+----------------------------------------
+[490000] Kernel Loaded : Now uploading Image pixel Test
+0, 0, 125, 125,   0
+0, 0, 125, 125,   0
+0, 0, 125, 125,   0
+0, 0, 125, 125,   0
+0, 0, 125, 125,   0
+[570000] -- Result generated, Calculation = 125*(60*2-64)/(2^6) = 109.375, expected = 109 , OUT PIXEL = 109
+[570000] Test Passed
+----------------------------------------------------------------------------------------------------
+[590000] Uploading Kernel With Mode - 0011 i.e. take absolute values not to divide
+ 0,   0,  -1,   0,   0
+ 0,  -4,  -8,  -4,   0
+-2,  -8,  64,  -8,  -2
+ 0,  -4,  -8,  -4,   0
+ 0,   0,  -1,   0,   0
+----------------------------------------
+[670000] Kernel Loaded : Now uploading Image pixel Test 1
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+[750000] -- Result generated, Calculation = 100, expected = 100 , OUT PIXEL = 100
+[750000] Test Passed
+----------------------------------------
+[780000] Kernel Loaded : Now uploading Image pixel Test 2
+20, 20, 20, 20, 20
+20, 20, 20, 20, 20
+20, 20, 13, 20, 20
+20, 20, 20, 20, 20
+20, 20, 20, 20, 20
+[860000] -- Result generated, Calculation = -248, expected = 248 , OUT PIXEL = 248
+[860000] Test Passed
+----------------------------------------------------------------------------------------------------
+[880000] Uploading Kernel With Mode - 0100 & shift by 0011 i.e. take absolute then divide by 2^3=8
+ 0,   0,  -1,   0,   0
+ 0,  -4,  -8,  -4,   0
+-2,  -8,  64,  -8,  -2
+ 0,  -4,  -8,  -4,   0
+ 0,   0,  -1,   0,   0
+----------------------------------------
+[960000] Kernel Loaded : Now uploading Image pixel Test 1
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+[1040000] -- Result generated, Calculation = 100/8 = 12.5, expected = 12 , OUT PIXEL = 12
+[1040000] Test Passed
+----------------------------------------
+[1070000] Kernel Loaded : Now uploading Image pixel Test 2
+20, 20, 20, 20, 20
+20, 20, 20, 20, 20
+20, 20, 13, 20, 20
+20, 20, 20, 20, 20
+20, 20, 20, 20, 20
+[1150000] -- Result generated, Calculation = -248/8 = -31, expected = 31 , OUT PIXEL = 31
+[1150000] Test Passed
+----------------------------------------------------------------------------------------------------
+[1170000] Uploading Kernel With Mode - 0101 i.e. clamp -ve values to 0
+ 0,   0,  -1,   0,   0
+ 0,  -4,  -8,  -4,   0
+-2,  -8,  64,  -8,  -2
+ 0,  -4,  -8,  -4,   0
+ 0,   0,  -1,   0,   0
+----------------------------------------
+[1250000] Kernel Loaded : Now uploading Image pixel Test 1
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+[1330000] -- Result generated, Calculation = 100, expected = 100 , OUT PIXEL = 100
+[1330000] Test Passed
+----------------------------------------
+[1360000] Kernel Loaded : Now uploading Image pixel Test 2
+20, 20, 20, 20, 20
+20, 20, 20, 20, 20
+20, 20, 13, 20, 20
+20, 20, 20, 20, 20
+20, 20, 20, 20, 20
+[1440000] -- Result generated, Calculation = -248, expected = 0 , OUT PIXEL = 0
+[1440000] Test Passed
+----------------------------------------------------------------------------------------------------
+[1460000] Uploading Kernel With Mode - 0110 & shift by 0011 i.e. clamp negative values to 0 then divide by 2^3 = 8
+ 0,   0,  -1,   0,   0
+ 0,  -4,  -8,  -4,   0
+-2,  -8,  64,  -8,  -2
+ 0,  -4,  -8,  -4,   0
+ 0,   0,  -1,   0,   0
+----------------------------------------
+[1540000] Kernel Loaded : Now uploading Image pixel Test 1
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+10, 10, 10, 10, 10
+[1620000] -- Result generated, Calculation = 100/8 = 12.5, expected = 12 , OUT PIXEL = 12
+[1620000] Test Passed
+----------------------------------------
+[1650000] Kernel Loaded : Now uploading Image pixel Test 2
+20, 20, 20, 20, 20
+20, 20, 20, 20, 20
+20, 20, 13, 20, 20
+20, 20, 20, 20, 20
+20, 20, 20, 20, 20
+[1730000] -- Result generated, Calculation = -248, expected = 0 , OUT PIXEL = 0
+[1730000] Test Passed
+----------------------------------------------------------------------------------------------------
+[1750000] -- Total Test done   = 11
+[1750000] -- Test Passed       = 11
+[1750000] -- Test Failed       = 0
+----------------------------------------------------------------------------------------------------
+Simulation complete via $finish(1) at time 1750 NS + 0
+../Verilog/conv5x5_TB.v:719         $finish;
+ncsim> exit
