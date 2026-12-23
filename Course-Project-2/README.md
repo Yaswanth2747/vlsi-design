@@ -1,234 +1,110 @@
-# **Multi-Mode Spatial Compute Engine — 5×5 Convolution Accelerator**
+<h1 align="center">RTL-to-GDSII Design of a Streaming 5×5 Convolution Engine</h1>
 
-### *EE671 – VLSI Design • Course Project – 2 • IIT Bombay*
+<p align="center">
+  Course project for EE671 (VLSI Design), IIT Bombay, Autumn 2025
+</p>
 
----
+<p align="center">
+  <img src="Physical_Verification/layout_pnr_innovus.png" alt="Final layout in Innovus" width="650">
+</p>
 
-## **Overview**
+<p align="center">
+  <em>Final routed layout in Innovus, about 157 × 156 µm</em>
+</p>
 
-This repository contains the complete RTL-to-GDS flow for a **5×5 Multi-Mode Spatial Compute Engine**, including:
+<p align="center">
+  <b>65 nm</b> &nbsp;|&nbsp; <b>100 MHz</b> &nbsp;|&nbsp; <b>12,931 µm²</b> &nbsp;|&nbsp; <b>2.17 mW</b> &nbsp;|&nbsp; <b>0 DRC violations</b>
+</p>
 
-* Synthesizable Verilog RTL
-* Image-driven verification flow
-* Post-synthesis simulation
-* Post-route netlists and timing/power/area reports
-* Physical verification (DRC, LVS-style connectivity, antenna)
+## Overview
 
-The project implements a **streaming convolution accelerator** capable of serial pixel ingestion, kernel-based filtering, and image reconstruction.
+This is a 5×5 convolution engine in Verilog, taken from RTL through synthesis in Cadence Genus and place and route in Cadence Innovus. The kernel is programmable, so the same hardware can blur, sharpen, emboss or detect edges.
 
----
+Data comes in as 40 bit packets, five 8 bit values at a time. An FSM runs each 5×5 window through eight multiply and accumulate stages, and each output pixel takes 9 clock cycles.
 
-## 📁 **Repository Structure**
+We tested it on real images. A Python script converts a PNG to hex, the testbench feeds it to the design, and a second script turns the output back into a PNG.
 
-```
-├── Physical_Design
-│   ├── Reports
-│   │   ├── postCTS_hold.rpt
-│   │   ├── postCTS_setup.rpt
-│   │   ├── postRoute_area.rpt
-│   │   ├── postRoute_hold.rpt
-│   │   ├── postRoute_power.rpt
-│   │   └── postRoute_setup.rpt
-│   └── RTL
-│       ├── conv5x5_postRoute_netlist.v
-│       ├── conv5x5_TB.vcd
-│       └── simulation.txt
-│
-├── Physical_Verification
-│   ├── antenna.rpt
-│   ├── connectivity.rpt
-│   ├── conv5x5.conn.rpt
-│   ├── conv5x5.geom.rpt
-│   ├── conv5x5.verify_antenna.rpt
-│   └── drc.rpt
-│
-├── Synthesis
-│   ├── Logs
-│   │   ├── area.rpt
-│   │   ├── gates.rpt
-│   │   ├── power.rpt
-│   │   ├── summary.rpt
-│   │   └── timing.rpt
-│   └── RTL
-│       ├── conv5x5_netlist.v
-│       ├── conv5x5_TB.vcd
-│       └── simulation_post_synthesis.log
-│
-└── Verilog
-    ├── autorun.sh
-    ├── conv5x5_image_TB.v
-    ├── conv5x5_TB.v
-    ├── conv5x5_TB.vcd
-    ├── conv5x5.v
-    ├── img_to_mem.py
-    ├── input.png
-    ├── mem_to_img.py
-    ├── output.png
-    ├── README
-    └── run-iverilog.sh
-```
+## Results
 
----
+Post route numbers from Innovus:
 
-## **Project Goal**
+* Technology: 65 nm
+* Clock: 100 MHz (10 ns period)
+* Worst setup slack: 1.521 ns, no violating paths (worst case corner)
+* Worst hold slack: 0.000 ns, no violating paths (best case corner)
+* Cell area: 12,931 µm² (3,108 cells, without fillers)
+* Placement density: 79.67%
+* Total power: 2.17 mW at 1.1 V (internal 1.34, switching 0.35, leakage 0.48)
+* DRC, antenna and connectivity: 0 violations
 
-Design, synthesize, place-route, and verify a **hardware convolution engine** that processes streaming image pixels with a customizable 5×5 kernel.
+Power assumes a default activity of 0.2. Timing was run with SI analysis off and low effort RC extraction, so these are not signoff numbers.
 
----
+The first layout had a few hold violations and one via DRC violation. We cleared them with `ecoRoute` and post route `optDesign`.
 
-## **Block Diagram**
+## Verification
 
-```
-      ┌──────────────┐     Streamed   ┌─────────────┐
-      │ img_to_mem.py│ ─── pixels ───▶│ conv5x5 RTL │───▶ output.hex
-      └──────────────┘                └─────────────┘
-              ▲                                              │
-              │                                              ▼
-    input.png, Kernel.hex                               mem_to_img.py
-                                                             │
-                                                             ▼
-                                                          output.png
-```
+All 11 functional tests pass on the RTL, the synthesized netlist and the post route netlist.
 
----
+<p align="center">
+  <img src="Verilog/input.png" alt="Input image" width="300">
+  &nbsp;&nbsp;
+  <img src="Verilog/output.png" alt="Output image" width="300">
+</p>
 
-## **Verification Flow (Image-Based)**
+<p align="center">
+  <em>Input (left) and output (right)</em>
+</p>
 
-The Verilog testbench `conv5x5_image_TB.v` emulates a UART-like serial interface:
+## Repository layout
 
-1. Convert PNG → mem/hex
+* `Verilog/` has the RTL, both testbenches and the image conversion scripts
+* `Synthesis/` has the Genus netlist, the area, power and timing reports, and the gate level simulation log
+* `Physical_Design/` has the post route netlist and the timing, area and power reports
+* `Physical_Verification/` has the layout image and the DRC, antenna, geometry and connectivity reports
 
-   ```bash
-   python3 img_to_mem.py input.png input.mem
-   mv input.mem input.hex
-   ```
+The design itself is in `Verilog/conv5x5.v`, so start there.
 
-2. Run simulation (RTL / synthesized / post-route)
+## Running the simulation
 
-   * RTL (Icarus):
-
-     ```
-     iverilog -o aout conv5x5.v conv5x5_image_TB.v
-     vvp aout
-     ```
-
-3. Convert output.hex → PNG
-
-   ```
-   python3 mem_to_img.py output.hex input.mem.dim
-   ```
-
----
-
-## **One-Shot Local Simulation**
-
-Use `autorun.sh`:
+You need Python 3.9 or later, Pillow and Icarus Verilog.
 
 ```bash
+pip install pillow
+cd Verilog
 ./autorun.sh
 ```
 
-This performs:
-✓ PNG → HEX
-✓ Auto-patch TB dimensions
-✓ RTL compile
-✓ Simulation
-✓ HEX → PNG
-✓ Cleanup
+This converts `input.png`, sets the image dimensions in the testbench, runs the simulation and writes `output.png`. To try another image, replace `input.png`. The kernels and output modes are in `img_to_mem.py`.
 
-Produces: `output.png`
+To run the steps by hand, convert the image first:
 
----
-
-## **Synthesis (Cadence Genus)**
-
-Folder: `Synthesis/`
-
-Contains:
-
-* `conv5x5_netlist.v` — synthesized gate-level netlist
-* timing/area/power reports
-* post-synthesis simulation logs
-
----
-
-## **Physical Design (Cadence Innovus)**
-
-Folder: `Physical_Design/`
-
-Includes:
-
-* **Post-CTS timing** (setup/hold)
-* **Post-route timing**
-* **Power report**
-* **Area report**
-* **Post-route netlist**
-* **Simulation waveform**
-
----
-
-## **Physical Verification**
-
-Folder: `Physical_Verification/`
-
-Contains:
-
-* DRC violations (`drc.rpt`)
-* Antenna check reports
-* Geometry & connectivity verification
-* Netlist-vs-layout connectivity report
-
----
-
-## **Dependencies**
-
-You only need the following on your local machine:
-
-```
-Python 3.9+
-Pillow (Python imaging library)
-Icarus Verilog (iverilog, vvp)
+```bash
+python3 img_to_mem.py input.png input.mem
+mv input.mem input.hex
 ```
 
-Install Pillow:
+Set the image dimensions in `conv5x5_image_TB.v` to match `input.mem.dim`, then:
 
+```bash
+iverilog -o aout conv5x5.v conv5x5_image_TB.v
+vvp aout
+python3 mem_to_img.py output.hex input.mem.dim
 ```
-pip install pillow
-```
 
----
+## Design flow
 
-## **Team**
+1. Wrote the RTL and checked it on images in Icarus Verilog
+2. Synthesized it in Genus and simulated the gate level netlist
+3. Did placement, clock tree synthesis and routing in Innovus
+4. Fixed the remaining hold and DRC violations on the routed design
+5. Ran DRC, antenna and connectivity checks in Innovus
+6. Simulated the post route netlist
 
-| Roll No. | Name                       |
-| -------- | -------------------------- |
-| 23B1277  | B Yaswanth Ram Kumar       |
-| 23B1260  | Prathmesh Santhosh Baral   |
-| 23B1289  | Jaswin Reddy Mandavyapuram |
-| 23B1236  | Kollapudi Jithin           |
+## Team
 
-Guided by **Prof. Laxmeesha Somappa**,
-Department of Electrical Engineering, IIT Bombay.
+* B Yaswanth Ram Kumar
+* Prathmesh Santhosh Baral
+* Jaswin Reddy Mandavyapuram
+* Kollapudi Jithin
 
----
-
-## 🏁 **End-to-End Flow Summary**
-
-```
-input.png
-   │
-   ▼
-img_to_mem.py  →  input.hex , Kernel.hex
-   │
-   ▼
-conv5x5 RTL / Netlist / Physical Netlist
-   │
-   ▼
-output.hex
-   │
-   ▼
-mem_to_img.py
-   │
-   ▼
-output.png
-```
+Guide: Prof. Laxmeesha Somappa, Department of Electrical Engineering, IIT Bombay
